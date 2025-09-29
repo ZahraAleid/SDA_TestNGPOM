@@ -2,7 +2,6 @@ package tests;
 
 import org.testng.annotations.Test;
 import pages.SLLoginPage;
-import pages.SLProductsPage;
 import utilities.ConfigReader;
 import utilities.Driver;
 

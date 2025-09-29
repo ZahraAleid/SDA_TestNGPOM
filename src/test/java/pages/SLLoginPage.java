@@ -21,6 +21,7 @@ public class SLLoginPage {
 
     public SLProductsPage clickLoginButton() {
         Driver.getDriver().findElement(loginButton).click();
+
         return new SLProductsPage();
     }
 

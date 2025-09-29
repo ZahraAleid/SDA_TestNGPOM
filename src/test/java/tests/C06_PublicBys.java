@@ -1,8 +1,6 @@
 package tests;
 
-import org.openqa.selenium.By;
 import org.testng.annotations.Test;
-import pages.SDLoginPage;
 import pages.SLLoginPage;
 import utilities.ConfigReader;
 import utilities.Driver;
