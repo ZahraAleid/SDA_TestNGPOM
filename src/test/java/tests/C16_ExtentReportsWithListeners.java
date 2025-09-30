@@ -5,14 +5,17 @@ import org.testng.ITestResult;
 import org.testng.SkipException;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 import pages.SLLoginPage;
 import utilities.ConfigReader;
 import utilities.Driver;
 import utilities.ExtentReportManager;
+import utilities.MyTestListener;
 
 import java.time.LocalTime;
 
+//@Listeners(MyTestListener.class)
 public class C16_ExtentReportsWithListeners {
 
 
